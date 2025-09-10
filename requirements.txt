@@ -1,0 +1,7 @@
+django-filter==25.1
+django-quill-editor==0.1.42
+djangorestframework==3.16.1
+Markdown==3.9
+pillow==11.3.0
+pip==24.0
+setuptools==65.5.0
